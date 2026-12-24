@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090807">
+<meta name="description" content="Menu digital Coffee Logic — Good Coffee, Good Mood.">
+<title>Menu Digital | Coffee Logic</title>
+<style>
+:root{--gold:#d7a94b;--gold2:#f5d98a;--bg:#090807;--panel:#15110b;--text:#f8edcf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#211707 0,#090807 48rem);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{text-align:center;padding:26px 16px 18px;border-bottom:1px solid #8e682a}
+.brand{font-family:Georgia,serif;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:.12em;color:var(--gold2);margin:0}
+.tagline{color:#c9a75c;letter-spacing:.24em;font-size:.72rem;margin-top:8px}
+nav{position:sticky;top:0;z-index:5;background:rgba(9,8,7,.94);backdrop-filter:blur(12px);border-bottom:1px solid #70501f;padding:10px;display:flex;gap:8px;overflow-x:auto}
+nav a{white-space:nowrap;color:var(--gold2);border:1px solid #80602a;border-radius:30px;padding:8px 13px;text-decoration:none;font-size:.8rem}
+nav a:hover{background:#3a2a10}
+main{width:min(100%,900px);margin:auto;padding:12px}
+.hero img,.menu-section img,.back img{display:block;width:100%;height:auto;border:1px solid #9c7431;border-radius:12px;box-shadow:0 10px 35px #000}
+.menu-section{padding:24px 0 8px;scroll-margin-top:68px}
+.menu-section h2{font-family:Georgia,serif;color:var(--gold2);font-size:1.55rem;text-align:center;margin:8px 0 14px}
+.image-button{display:block;border:0;padding:0;background:none;width:100%;cursor:zoom-in}
+.back{padding:26px 0}
+footer{text-align:center;border-top:1px solid #70501f;padding:28px 14px;color:#c9a75c;letter-spacing:.16em;font-size:.8rem}
+#viewer{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:10;display:none;align-items:center;justify-content:center;padding:12px}
+#viewer.open{display:flex}#viewer img{max-width:100%;max-height:92vh;object-fit:contain}
+#close{position:absolute;right:16px;top:12px;color:#fff;background:#38280f;border:1px solid var(--gold);border-radius:50%;width:42px;height:42px;font-size:1.5rem}
+@media(min-width:700px){main{padding:22px}.menu-section{padding-top:34px}.menu-section img{border-radius:16px}}
+</style>
+</head>
+<body>
+<header><h1 class="brand">COFFEE LOGIC</h1><div class="tagline">GOOD COFFEE · GOOD MOOD</div></header>
+<nav aria-label="Kategori menu">
+<a href="#cover">Cover</a>
+<a href="#01-coffee-hot">Coffee Hot</a>
+<a href="#02-coffee-cool">Coffee Cool</a>
+<a href="#03-sparkling">Sparkling</a>
+<a href="#04-cool-coffee-noncoffee">Cool Coffee</a>
+<a href="#05-non-coffee">Non Coffee</a>
+<a href="#06-tea">Tea</a>
+<a href="#07-susu-kambing">Susu Kambing</a>
+<a href="#08-food-toast">Food</a>
+<a href="#09-snacks">Snacks</a>
+<a href="#10-main-food">Main Food</a>
+<a href="#11-roti-dessert">Roti</a>
+<a href="#12-dessert">Dessert</a>
+<a href="#13-ayam-nasi">Ayam & Nasi</a>
+<a href="#14-sate">Sate</a>
+<a href="#15-mont-blanc">Mont Blanc</a>
+</nav>
+<main>
+<div class="hero" id="cover"><img src="images/00-cover.webp" alt="Cover menu Coffee Logic"></div>
+
+      <section class="menu-section" id="01-coffee-hot">
+        <h2>Coffee Hot</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Coffee Hot" onclick="openViewer('images/01-coffee-hot.webp')">
+          <img src="images/01-coffee-hot.webp" alt="Menu Coffee Logic: Coffee Hot" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="02-coffee-cool">
+        <h2>Coffee Cool</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Coffee Cool" onclick="openViewer('images/02-coffee-cool.webp')">
+          <img src="images/02-coffee-cool.webp" alt="Menu Coffee Logic: Coffee Cool" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="03-sparkling">
+        <h2>Sparkling Series</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Sparkling Series" onclick="openViewer('images/03-sparkling.webp')">
+          <img src="images/03-sparkling.webp" alt="Menu Coffee Logic: Sparkling Series" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="04-cool-coffee-noncoffee">
+        <h2>Cool Coffee & Non Coffee</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Cool Coffee & Non Coffee" onclick="openViewer('images/04-cool-coffee-noncoffee.webp')">
+          <img src="images/04-cool-coffee-noncoffee.webp" alt="Menu Coffee Logic: Cool Coffee & Non Coffee" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="05-non-coffee">
+        <h2>Non Coffee</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Non Coffee" onclick="openViewer('images/05-non-coffee.webp')">
+          <img src="images/05-non-coffee.webp" alt="Menu Coffee Logic: Non Coffee" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="06-tea">
+        <h2>Tea & Specials</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Tea & Specials" onclick="openViewer('images/06-tea.webp')">
+          <img src="images/06-tea.webp" alt="Menu Coffee Logic: Tea & Specials" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="07-susu-kambing">
+        <h2>Susu Kambing</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Susu Kambing" onclick="openViewer('images/07-susu-kambing.webp')">
+          <img src="images/07-susu-kambing.webp" alt="Menu Coffee Logic: Susu Kambing" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="08-food-toast">
+        <h2>Food Menu</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Food Menu" onclick="openViewer('images/08-food-toast.webp')">
+          <img src="images/08-food-toast.webp" alt="Menu Coffee Logic: Food Menu" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="09-snacks">
+        <h2>Snacks</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Snacks" onclick="openViewer('images/09-snacks.webp')">
+          <img src="images/09-snacks.webp" alt="Menu Coffee Logic: Snacks" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="10-main-food">
+        <h2>Main Food & Dimsum</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Main Food & Dimsum" onclick="openViewer('images/10-main-food.webp')">
+          <img src="images/10-main-food.webp" alt="Menu Coffee Logic: Main Food & Dimsum" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="11-roti-dessert">
+        <h2>Roti & Dessert</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Roti & Dessert" onclick="openViewer('images/11-roti-dessert.webp')">
+          <img src="images/11-roti-dessert.webp" alt="Menu Coffee Logic: Roti & Dessert" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="12-dessert">
+        <h2>Dessert</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Dessert" onclick="openViewer('images/12-dessert.webp')">
+          <img src="images/12-dessert.webp" alt="Menu Coffee Logic: Dessert" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="13-ayam-nasi">
+        <h2>Ayam & Nasi</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Ayam & Nasi" onclick="openViewer('images/13-ayam-nasi.webp')">
+          <img src="images/13-ayam-nasi.webp" alt="Menu Coffee Logic: Ayam & Nasi" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="14-sate">
+        <h2>Sate</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Sate" onclick="openViewer('images/14-sate.webp')">
+          <img src="images/14-sate.webp" alt="Menu Coffee Logic: Sate" loading="lazy">
+        </button>
+      </section>
+
+      <section class="menu-section" id="15-mont-blanc">
+        <h2>Mont Blanc</h2>
+        <button class="image-button" type="button" aria-label="Perbesar gambar Mont Blanc" onclick="openViewer('images/15-mont-blanc.webp')">
+          <img src="images/15-mont-blanc.webp" alt="Menu Coffee Logic: Mont Blanc" loading="lazy">
+        </button>
+      </section>
+<div class="back"><img src="images/16-back-cover.webp" alt="Back cover Coffee Logic"></div>
+</main>
+<footer>COFFEE LOGIC<br><br>GOOD COFFEE · GOOD MOOD</footer>
+<div id="viewer" role="dialog" aria-modal="true" aria-label="Perbesar gambar menu" onclick="closeViewer()">
+<button id="close" type="button" aria-label="Tutup" onclick="closeViewer()">×</button>
+<img id="viewer-img" alt="Gambar menu diperbesar">
+</div>
+<script>
+function openViewer(src){const v=document.getElementById('viewer');document.getElementById('viewer-img').src=src;v.classList.add('open');}
+function closeViewer(){document.getElementById('viewer').classList.remove('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
+</script>
+</body></html>
